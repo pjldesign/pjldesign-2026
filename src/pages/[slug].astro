@@ -11,7 +11,7 @@ export async function getStaticPaths() {
 
 const { project, all } = Astro.props;
 const { title, tags, cover, images, video, siteLink, siteLinkType } = project.data;
-const siteLinkLabel = { visit: 'Visit Site', beta: 'Preview Beta Site' };
+const siteLinkLabel = { visit: 'Visit Site', beta: 'Preview Beta Site', subscribe: 'Subscribe to Fortune' };
 const { Content } = await render(project);
 const related = relatedPool(project, all);
 

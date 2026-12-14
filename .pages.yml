@@ -76,6 +76,8 @@ content:
               label: Visit Site
             - name: beta
               label: Preview Beta Site
+            - name: subscribe
+              label: Subscribe to Fortune
 
       - name: legacyUrl
         label: Old URL (for redirects)
