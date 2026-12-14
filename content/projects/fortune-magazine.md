@@ -7,8 +7,8 @@ cover: "https://pjl-site-media.s3.amazonaws.com/galleries/65/1752_fortune_cov.pn
 zoom: 100
 images: ["https://pjl-site-media.s3.amazonaws.com/galleries/65/1751_fortune1.png","https://pjl-site-media.s3.amazonaws.com/galleries/65/1757_fortune9.png","https://pjl-site-media.s3.amazonaws.com/galleries/65/1758_fortune8.png","https://pjl-site-media.s3.amazonaws.com/galleries/65/1759_fortune10.png","https://pjl-site-media.s3.amazonaws.com/galleries/65/1760_fortune11.png","https://pjl-site-media.s3.amazonaws.com/galleries/65/1753_fortune6.png","https://pjl-site-media.s3.amazonaws.com/galleries/65/1754_fortune4.png"]
 video: null
-siteLink: "https://fortune.com/subscribe"
-siteLinkType: "subscribe"
+siteLink: null
+siteLinkType: null
 draft: false
 legacyUrl: "/fortune-magazine.html"
 ---

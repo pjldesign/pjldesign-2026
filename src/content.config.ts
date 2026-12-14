@@ -18,7 +18,7 @@ const projects = defineCollection({
     video: z.string().nullable().default(null),
     siteLink: z.string().nullable().default(null),
     // which button the site link renders as; null = no button
-    siteLinkType: z.enum(['visit', 'beta', 'subscribe']).nullable().default(null),
+    siteLinkType: z.enum(['visit', 'beta']).nullable().default(null),
     draft: z.boolean().default(false),
     legacyUrl: z.string().optional(),
   }),
