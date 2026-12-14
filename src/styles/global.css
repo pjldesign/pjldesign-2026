@@ -135,6 +135,23 @@
 .nav-wrapper[data-contact-open] {
   background: #fff;
 }
+/* The menu stays out of sight (and out of reach) while the orange welcome runs, then fades in as it lifts.
+   Not applied when the welcome is skipped (logo click), so the menu doesn't blink. The animation is a
+   last-resort release, like the scroll lock's, so a script error can never leave the menu hidden. */
+html[data-preloading]:not([data-no-welcome]) .nav-wrapper {
+  opacity: 0;
+  visibility: hidden;
+  pointer-events: none;
+  transition: none;
+  animation: nav-failsafe 0s 10s forwards;
+}
+@keyframes nav-failsafe {
+  to {
+    opacity: 1;
+    visibility: visible;
+    pointer-events: auto;
+  }
+}
 /* while a video plays the menu fades out and slides up (as on the old site) */
 body[data-movie] .nav-wrapper {
   opacity: 0;

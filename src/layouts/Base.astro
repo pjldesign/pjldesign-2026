@@ -65,7 +65,7 @@ const links = [
     <link rel="preload" as="font" type="font/woff" href="/fonts/NeueHaasUnicaW1G-Light.woff" crossorigin />
     <link rel="preconnect" href="https://pjl-site-media.s3.amazonaws.com" crossorigin />
     {/* the home intro locks scrolling (see global.css); without JavaScript it could never unlock */}
-    <noscript><style>html[data-preloading]{overflow:visible !important;touch-action:auto !important;animation:none !important}</style></noscript>
+    <noscript><style>html[data-preloading]{overflow:visible !important;touch-action:auto !important;animation:none !important}html[data-preloading] .nav-wrapper{opacity:1 !important;visibility:visible !important;pointer-events:auto !important}</style></noscript>
     <ClientRouter />
   </head>
   <body data-page={page}>

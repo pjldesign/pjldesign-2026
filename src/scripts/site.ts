@@ -284,6 +284,7 @@ async function initHero() {
     cancelled = true;
     clearTimeout(timer);
     html.removeAttribute('data-preloading'); // never leave the page locked behind us
+    html.removeAttribute('data-no-welcome');
   });
 
   const skipIntro = skipIntroOnce && introSeen;
@@ -292,6 +293,7 @@ async function initHero() {
   // Scrolling stays locked until the slideshow starts (see "data-preloading" in global.css).
   // The intro always starts from the top, so a reload can't leave the visitor scrolled past it.
   html.setAttribute('data-preloading', '');
+  html.toggleAttribute('data-no-welcome', skipIntro); // with the welcome skipped the menu stays put
   window.scrollTo(0, 0);
 
   const reduce = reduceMotion.matches;
@@ -308,7 +310,8 @@ async function initHero() {
 
   hero.removeAttribute('data-intro');
   hero.setAttribute('data-running', '');
-  html.removeAttribute('data-preloading'); // intro is done: unlock scrolling
+  html.removeAttribute('data-preloading'); // intro is done: unlock scrolling, show the menu
+  html.removeAttribute('data-no-welcome');
   if (reduce || slides.length < 2) return;
 
   const go = async (next: number) => {
